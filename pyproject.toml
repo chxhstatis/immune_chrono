@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "immune-chrono"
+version = "0.1.0"
+description = "Offline FP64 reference operators for split, transport and support audits"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8"]
+
+[tool.setuptools]
+packages = ["immune_chrono"]

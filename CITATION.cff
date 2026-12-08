@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use immune_chrono in your research, please cite this software and the accompanying manuscript."
+title: "immune_chrono: Deterministic FP64 identifiability audit operators for dynamic virtual cell models"
+version: "0.1.0"
+date-released: "2026-12-08"
+license: "MIT"
+repository-code: "https://github.com/chxhstatis/immune_chrono"
+authors:
+  - name: "ImmuneChrono Contributors"
+keywords:
+  - single-cell
+  - virtual-cell
+  - optimal-transport
+  - flow-matching
+  - identifiability
+  - out-of-distribution
